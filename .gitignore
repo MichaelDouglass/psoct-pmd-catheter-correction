@@ -1,0 +1,5 @@
+# MATLAB Filetypes
+*.asv
+
+# Example data (too large for git; hosted separately)
+data/

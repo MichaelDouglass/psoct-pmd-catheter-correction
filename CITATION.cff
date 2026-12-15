@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript below."
+title: "psoct-pmd-catheter-correction: PMD Compensation and Catheter Correction for PSOCT"
+type: software
+version: 1.0.0
+license: MIT
+abstract: "MATLAB toolbox for polarization-sensitive optical coherence tomography (PSOCT): compensation of polarization mode dispersion based on spectral binning, and correction of the static and scan-angle-dependent retardance of a rotating forward-facing catheter. It accompanies the manuscript 'Depth-resolved optic axis orientation mapping with a forward-facing PSOCT catheter.'"
+authors:
+  - family-names: Douglass
+    given-names: Michael
+    affiliation: "Department of Biomedical Engineering, Case Western Reserve University"
+    orcid: "https://orcid.org/0000-0001-9790-7263"
+  - family-names: Sheft
+    given-names: Maxina
+    affiliation: "Harvard Medical School and Massachusetts General Hospital, Wellman Center for Photomedicine; Massachusetts Institute of Technology"
+    orcid: "https://orcid.org/0000-0002-3273-7125"
+  - family-names: Rollins
+    given-names: "Andrew M."
+    affiliation: "Department of Biomedical Engineering, Case Western Reserve University"
+    orcid: "https://orcid.org/0000-0002-7780-4862"
+  - family-names: Villiger
+    given-names: Martin
+    affiliation: "Harvard Medical School and Massachusetts General Hospital, Wellman Center for Photomedicine; Massachusetts Institute of Technology"
+    orcid: "https://orcid.org/0000-0003-3819-1271"
+keywords:
+  - polarization-sensitive optical coherence tomography
+  - PSOCT
+  - polarization mode dispersion
+  - optic axis orientation
+  - catheter
+  - MATLAB
+preferred-citation:
+  type: unpublished
+  title: "Depth-resolved optic axis orientation mapping with a forward-facing PSOCT catheter"
+  authors:
+    - family-names: Douglass
+      given-names: Michael
+    - family-names: Sheft
+      given-names: Maxina
+    - family-names: Rollins
+      given-names: "Andrew M."
+    - family-names: Villiger
+      given-names: Martin
+  year: 2026
+  notes: "Manuscript under review"
